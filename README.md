@@ -1,5 +1,7 @@
 # 🎨 Tmux Cyan/Green Theme Configuration
 
+English | [简体中文](./README_zh.md)
+
 A beautiful cyan and green themed tmux configuration based on [Oh my tmux!](https://github.com/gpakosz/.tmux)
 
 ## ✨ Features
