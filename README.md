@@ -62,11 +62,11 @@ tmux source-file ~/.tmux.conf
 
 | Element | Color | Hex Code | Usage |
 |---------|-------|----------|-------|
-| Dark Teal | ![#003a3a](https://via.placeholder.com/15/003a3a/000000?text=+) | `#003a3a` | Background |
-| Medium Teal | ![#004d4d](https://via.placeholder.com/15/004d4d/000000?text=+) | `#004d4d` | Panel borders |
-| Bright Cyan | ![#00ffff](https://via.placeholder.com/15/00ffff/000000?text=+) | `#00ffff` | Active highlights |
-| Bright Green | ![#00ff00](https://via.placeholder.com/15/00ff00/000000?text=+) | `#00ff00` | Status indicators |
-| Light Cyan | ![#e0ffff](https://via.placeholder.com/15/e0ffff/000000?text=+) | `#e0ffff` | Text |
+| Dark Teal | ![#003a3a](https://img.shields.io/badge/-%20-003a3a?style=flat-square) | `#003a3a` | Background |
+| Medium Teal | ![#004d4d](https://img.shields.io/badge/-%20-004d4d?style=flat-square) | `#004d4d` | Panel borders |
+| Bright Cyan | ![#00ffff](https://img.shields.io/badge/-%20-00ffff?style=flat-square) | `#00ffff` | Active highlights |
+| Bright Green | ![#00ff00](https://img.shields.io/badge/-%20-00ff00?style=flat-square) | `#00ff00` | Status indicators |
+| Light Cyan | ![#e0ffff](https://img.shields.io/badge/-%20-e0ffff?style=flat-square) | `#e0ffff` | Text |
 
 ## 🔧 Customization
 
